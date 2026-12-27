@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="DARZI STUDIO — premium Pakistani designer tailoring and custom clothing.">
+  <title>DARZI STUDIO — Tradition, Tailored to Perfection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">MADE TO MEASURE · DELIVERING ACROSS PAKISTAN</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="DARZI STUDIO home"><span class="brand-mark">DS</span><span><b>DARZI STUDIO</b><small>PAKISTANI DESIGNER TAILORING</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#collections">Collections</a><a href="#custom">Custom Tailoring</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="icon-button bag-button" id="cartOpen" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+      <a class="whatsapp-link" id="navWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> PAKISTANI DESIGNER COLLECTION · 2026</p>
+        <h1>Tradition,<br><em>Tailored</em> to<br>Perfection.</h1>
+        <p class="hero-description">Discover the art of Pakistani tailoring. From timeless shalwar kameez to sophisticated formal wear, every piece is crafted with precision, elegance and individuality.</p>
+        <div class="feature-list"><span>Premium Fabrics</span><span>Expert Stitching</span><span>Custom Measurements</span></div>
+        <div class="hero-ctas"><a class="button button-dark" href="#collections">Explore Collection <span>↗</span></a><a class="text-link" href="#custom">Book a Consultation <span>↗</span></a></div>
+        <div class="hero-index"><span>01 — 05</span><span class="index-line"></span><span>THE SIGNATURE EDIT</span></div>
+      </div>
+
+      <div class="showcase" id="showcase" aria-label="Featured outfit carousel">
+        <div class="showcase-orbit"></div>
+        <div class="showcase-kicker">THE SIGNATURE EDIT <span>✳</span></div>
+        <button class="slide-arrow prev" id="prevProduct" aria-label="Previous outfit">←</button>
+        <div class="outfit-stage" id="outfitStage">
+          <div class="outfit-ghost ghost-left" id="ghostLeft"></div>
+          <div class="outfit-ghost ghost-right" id="ghostRight"></div>
+          <div class="outfit-main" id="outfitMain"><img id="heroImage" alt="Selected designer outfit"></div>
+          <div class="stage-caption"><span>DESIGN NO. <b id="designNo">001</b></span><span>MADE WITH INTENTION</span></div>
+        </div>
+        <button class="slide-arrow next" id="nextProduct" aria-label="Next outfit">→</button>
+        <div class="showcase-dots" id="showcaseDots"></div>
+      </div>
+
+      <aside class="product-panel" id="productPanel">
+        <div class="panel-top"><span class="eyebrow">FEATURED PIECE</span><span class="availability"><i></i> MADE TO ORDER</span></div>
+        <p class="product-number" id="productNumber">01 / 05</p>
+        <h2 id="heroProductName">Classic Cotton<br>Shalwar Kameez</h2>
+        <div class="price-row"><strong id="heroPrice">Rs. 5,500</strong><del id="heroOriginal">Rs. 7,000</del><span class="discount" id="heroDiscount">21% OFF</span></div>
+        <p class="fabric-label">FABRIC & FINISH</p><p class="fabric-copy" id="heroFabric">Premium wash & wear · Soft structured finish</p>
+        <div class="option-block"><div class="option-heading">COLOUR <span id="selectedColourName">Ivory</span></div><div class="swatches" id="heroSwatches"></div></div>
+        <div class="option-block"><div class="option-heading">SELECT SIZE <a href="#sizeGuide">Size guide</a></div><div class="sizes" id="heroSizes"></div></div>
+        <p class="custom-note">Need a more personal fit? <a href="#custom">Choose custom measurements.</a></p>
+        <button class="button button-gold full-button" id="heroAdd">Add to Bag <span>＋</span></button>
+        <p class="panel-footnote">Nationwide delivery · Order confirmation on WhatsApp</p>
+      </aside>
+    </section>
+
+    <section class="marquee"><div>CRAFTED FOR YOUR EVERYDAY <span>✳</span> ROOTED IN HERITAGE <span>✳</span> MADE TO FEEL LIKE YOU <span>✳</span> CRAFTED FOR YOUR EVERYDAY <span>✳</span></div></section>
+
+    <section class="section collection-section" id="collections">
+      <div class="section-heading"><div><p class="eyebrow">THE DARZI EDIT · 2026</p><h2>Pieces with<br><em>presence.</em></h2></div><p>Considered silhouettes. Thoughtful details.<br>Traditional craft, interpreted for today.</p></div>
+      <div class="category-grid">
+        <a class="category-card category-large" href="#productGrid" data-category="Shalwar Kameez"><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1200&q=85" alt="Editorial menswear portrait"><span class="category-meta">01 / EVERYDAY ELEGANCE</span><h3>Shalwar Kameez</h3><span class="category-explore">Explore collection ↗</span></a>
+        <a class="category-card" href="#productGrid" data-category="Premium Kurta"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=85" alt="Tailored menswear"><span class="category-meta">02 / REFINED ESSENTIALS</span><h3>Premium Kurta</h3><span class="category-explore">Explore ↗</span></a>
+        <a class="category-card" href="#productGrid" data-category="Waistcoats"><img src="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=900&q=85" alt="Formal menswear styling"><span class="category-meta">03 / LAYERED CHARACTER</span><h3>Waistcoats</h3><span class="category-explore">Explore ↗</span></a>
+        <a class="category-card" href="#productGrid" data-category="Sherwanis"><img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=85" alt="Formal tailoring detail"><span class="category-meta">04 / OCCASIONWEAR</span><h3>Sherwanis</h3><span class="category-explore">Explore ↗</span></a>
+        <a class="category-card" href="#productGrid" data-category="Men's Formal Suits"><img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=900&q=85" alt="Classic formal suit"><span class="category-meta">05 / MODERN FORMAL</span><h3>Men's Formal Suits</h3><span class="category-explore">Explore ↗</span></a>
+        <a class="category-card" href="#productGrid" data-category="Wedding Collection"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85" alt="Wedding occasion atmosphere"><span class="category-meta">06 / CELEBRATION</span><h3>Wedding Collection</h3><span class="category-explore">Explore ↗</span></a>
+      </div>
+    </section>
+
+    <section class="section products-section" id="productGrid">
+      <div class="section-heading compact"><div><p class="eyebrow">CURATED FOR YOU</p><h2>Explore the <em>collection.</em></h2></div><a class="text-link" href="#custom">Need something made for you? ↗</a></div>
+      <div class="filter-row"><button class="filter active" data-filter="All">All pieces</button><button class="filter" data-filter="Shalwar Kameez">Shalwar Kameez</button><button class="filter" data-filter="Premium Kurta">Kurtas</button><button class="filter" data-filter="Waistcoats">Waistcoats</button><button class="filter" data-filter="Formal">Formal</button></div>
+      <div class="product-grid" id="productCards"></div>
+    </section>
+
+    <section class="custom-section" id="custom">
+      <div class="custom-image"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=85" alt="Fashion editorial portrait"></div>
+      <div class="custom-copy"><p class="eyebrow">THE BESPOKE EXPERIENCE</p><h2>Your Measurements.<br><em>Your Signature.</em></h2><p>Every individual is different. Our custom tailoring service allows you to create clothing that reflects your personal style, preferred fit and individual measurements.</p>
+        <div class="steps"><div><b>01</b><span><strong>Choose Your Design</strong><small>Start with a silhouette you love.</small></span></div><div><b>02</b><span><strong>Share Your Measurements</strong><small>Tell us how you like your clothes to fit.</small></span></div><div><b>03</b><span><strong>We Craft Your Outfit</strong><small>Your order is confirmed with our team.</small></span></div></div>
+        <button class="button button-light" id="customStart">Start Custom Tailoring <span>↗</span></button>
+      </div>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="story-intro"><p class="eyebrow">A CRAFT THAT CARRIES FORWARD</p><h2>Crafted With Heritage.<br><em>Designed for Today.</em></h2><p>At DARZI STUDIO, we believe clothing is more than fabric and stitching. It is a reflection of identity, culture and personal expression.</p><p>Inspired by Pakistani craftsmanship and modern design, we bring traditional tailoring into a new era of sophistication.</p><a href="#custom" class="text-link">Discover the bespoke process ↗</a></div>
+      <div class="story-images"><img class="story-img-one" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=85" alt="Textile craftsmanship"><img class="story-img-two" src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=85" alt="Tailoring workspace"><span>DETAIL IS THE DIFFERENCE.</span></div>
+    </section>
+
+    <section class="trust-strip"><div><span>✳</span><b>Premium Fabric Selection</b><small>Thoughtful material choices</small></div><div><span>✳</span><b>Experienced Tailors</b><small>Care in every construction</small></div><div><span>✳</span><b>Custom Measurements</b><small>A fit shaped around you</small></div><div><span>✳</span><b>Nationwide Delivery</b><small>Across Pakistan</small></div></section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main"><div class="footer-brand"><a class="brand brand-footer" href="#home"><span class="brand-mark">DS</span><span><b>DARZI STUDIO</b><small>PAKISTANI DESIGNER TAILORING</small></span></a><h2>Tradition, Tailored<br><em>to Perfection.</em></h2><p>Made with intention. Worn with confidence.</p></div>
+      <div class="footer-col"><b>EXPLORE</b><a href="#home">Home</a><a href="#collections">Collections</a><a href="#custom">Custom Tailoring</a><a href="#story">About Us</a></div>
+      <div class="footer-col"><b>LET'S TALK</b><a id="footerWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp ↗</a><a href="#" id="instagramLink">Instagram ↗</a><a href="tel:+923000000000">+92 300 0000000</a><a href="mailto:hello@darzistudio.pk">hello@darzistudio.pk</a></div>
+      <div class="footer-col"><b>VISIT / DELIVERY</b><p>Karachi, Pakistan<br>Nationwide delivery</p><p>Business hours<br>To be confirmed</p></div>
+    </div><div class="footer-bottom"><span>© 2026 DARZI STUDIO. All Rights Reserved.</span><span>DESIGNED WITH RESPECT FOR THE CRAFT.</span></div>
+  </footer>
+
+  <!-- Product detail modal -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true"><div class="modal product-modal" role="dialog" aria-modal="true" aria-label="Product details"><button class="modal-close" data-close>×</button><div id="detailContent"></div></div></div>
+  <!-- Cart drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"><aside class="cart-drawer"><div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping bag <span id="drawerCount">(0)</span></h2></div><button class="modal-close" id="cartClose">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-summary"><div><span>Subtotal</span><b id="cartSubtotal">Rs. 0</b></div><small>Delivery charges, if any, are confirmed by our team.</small><button class="button button-dark full-button" id="checkoutButton">Continue to Order ↗</button></div></aside></div>
+  <!-- Checkout modal -->
+  <div class="modal-backdrop" id="checkoutModal" aria-hidden="true"><div class="modal checkout-modal" role="dialog" aria-modal="true"><button class="modal-close" data-close>×</button><p class="eyebrow">ORDER DETAILS</p><h2>Let's make it <em>yours.</em></h2><form id="checkoutForm"><label>Full name<input name="name" required placeholder="Your name"></label><label>Phone number<input name="phone" required type="tel" placeholder="+92 3XX XXXXXXX"></label><label>Delivery address<textarea name="address" required rows="3" placeholder="House, street, area, city"></textarea></label><label>City<select name="city" required><option value="">Select city</option><option>Karachi</option><option>Lahore</option><option>Islamabad</option><option>Rawalpindi</option><option>Other</option></select></label><label>Preferred payment<select name="payment"><option>Cash on Delivery</option><option>Bank Transfer</option><option>Easypaisa</option><option>JazzCash</option></select></label><p class="checkout-total">Order total <b id="checkoutTotal">Rs. 0</b></p><button class="button button-gold full-button" type="submit">Send Order on WhatsApp ↗</button><small>No online payment is taken on this demo site. Payment is arranged directly with the store.</small></form></div></div>
+  <!-- Custom tailoring modal -->
+  <div class="modal-backdrop" id="customModal" aria-hidden="true"><div class="modal custom-modal" role="dialog" aria-modal="true"><button class="modal-close" data-close>×</button><p class="eyebrow">MADE FOR YOUR MEASUREMENTS</p><h2>Begin your <em>bespoke order.</em></h2><form id="customForm"><label>Full name<input name="name" required></label><label>Phone number<input name="phone" required type="tel"></label><label>Outfit type<select name="outfit"><option>Shalwar Kameez</option><option>Kurta</option><option>Waistcoat</option><option>Sherwani</option><option>Formal Suit</option><option>Other</option></select></label><div class="measurement-grid"><label>Chest (in)<input name="chest" type="number" step=".25"></label><label>Shoulder (in)<input name="shoulder" type="number" step=".25"></label><label>Shirt length (in)<input name="shirtLength" type="number" step=".25"></label><label>Sleeve length (in)<input name="sleeveLength" type="number" step=".25"></label><label>Waist (in)<input name="waist" type="number" step=".25"></label><label>Trouser length (in)<input name="trouserLength" type="number" step=".25"></label></div><label>Additional instructions<textarea name="notes" rows="3" placeholder="Preferred fit, colour, fabric or other details"></textarea></label><p class="measurement-help" id="sizeGuide"><b>Measurement guide:</b> Use a flexible tape, keep it comfortably level, and measure over light clothing. If unsure, leave fields blank and arrange a consultation first.</p><button class="button button-gold full-button" type="submit">Request a Consultation ↗</button></form></div></div>
+
+  <!-- Front-end demo admin. Change the passcode in js/main.js before sharing. -->
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true"><div class="modal admin-modal" role="dialog" aria-modal="true"><button class="modal-close" data-close>×</button><p class="eyebrow">STORE MANAGEMENT</p><h2>Studio <em>admin.</em></h2><div id="adminLogin"><label>Demo passcode<input id="adminPass" type="password" placeholder="Enter passcode"></label><button class="button button-dark full-button" id="adminLoginButton">Unlock admin</button><small>Demo passcode is configured in js/main.js. This is not secure authentication.</small></div><div id="adminPanel" hidden><div class="admin-toolbar"><button class="button button-gold" id="addProductButton">＋ Add product</button><button class="text-link" id="exportProducts">Export products JSON ↓</button></div><div id="adminProducts"></div><hr><label>WhatsApp business number (country code, digits only)<input id="adminWhatsApp" placeholder="923001234567"></label><button class="button button-dark full-button" id="saveWhatsApp">Save contact number</button><p class="admin-warning">Changes are stored only in this browser's localStorage. Do not enter customer payment data here. Production use requires authenticated admin access and a secure database.</p></div></div></div>
+
+  <button class="admin-shortcut" id="adminOpen" aria-label="Open admin">DS</button>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
